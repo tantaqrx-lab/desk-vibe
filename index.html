@@ -1,0 +1,349 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DeskVibe | Cool Desktop Accessories</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0d1117;
+            color: white;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: #111827;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #00e5ff;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00e5ff;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 500px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(135deg, #111827, #172554);
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #00e5ff;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #cbd5e1;
+            margin-bottom: 30px;
+        }
+
+        .shop-button {
+            display: inline-block;
+            padding: 14px 30px;
+            background: #00e5ff;
+            color: #001018;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .shop-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px #00e5ff;
+        }
+
+        /* Products */
+        .products-section {
+            padding: 70px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 35px;
+            margin-bottom: 40px;
+        }
+
+        .filters {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .filter-button {
+            padding: 10px 20px;
+            border: 1px solid #00e5ff;
+            background: transparent;
+            color: white;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .filter-button:hover {
+            background: #00e5ff;
+            color: #001018;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            background: #161d29;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            transition: 0.3s;
+            border: 1px solid #273244;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            border-color: #00e5ff;
+            box-shadow: 0 10px 30px rgba(0, 229, 255, 0.15);
+        }
+
+        .product-image {
+            height: 180px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 80px;
+            background: #0d1117;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .product-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .product-card p {
+            color: #94a3b8;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            color: #00e5ff;
+            font-size: 22px;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .cart-button {
+            padding: 10px 20px;
+            width: 100%;
+            border: none;
+            border-radius: 7px;
+            background: #00e5ff;
+            color: #001018;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .cart-button:hover {
+            background: white;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #111827;
+            color: #94a3b8;
+        }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            nav ul {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">DeskVibe</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Accessories</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div>
+            <h1>Upgrade Your <span>Desk</span></h1>
+
+            <p>
+                Discover cool accessories that make your desktop setup
+                smarter, cleaner and more stylish.
+            </p>
+
+            <a href="#products" class="shop-button">
+                Explore Accessories
+            </a>
+        </div>
+    </section>
+
+
+    <!-- Products -->
+    <section class="products-section" id="products">
+
+        <h2 class="section-title">Popular Accessories</h2>
+
+        <div class="filters">
+            <button class="filter-button">All</button>
+            <button class="filter-button">Gaming</button>
+            <button class="filter-button">Lighting</button>
+            <button class="filter-button">Desk Setup</button>
+        </div>
+
+
+        <div class="product-grid">
+
+            <div class="product-card">
+                <div class="product-image">⌨️</div>
+                <h3>RGB Mechanical Keyboard</h3>
+                <p>Upgrade your typing and gaming experience.</p>
+                <span class="price">$79.99</span>
+                <button class="cart-button" onclick="addToCart('RGB Mechanical Keyboard')">
+                    Add to Cart
+                </button>
+            </div>
+
+
+            <div class="product-card">
+                <div class="product-image">🖱️</div>
+                <h3>Wireless Gaming Mouse</h3>
+                <p>Fast, smooth and comfortable for everyday use.</p>
+                <span class="price">$49.99</span>
+                <button class="cart-button" onclick="addToCart('Wireless Gaming Mouse')">
+                    Add to Cart
+                </button>
+            </div>
+
+
+            <div class="product-card">
+                <div class="product-image">💡</div>
+                <h3>LED Desk Lamp</h3>
+                <p>Give your workspace a modern atmosphere.</p>
+                <span class="price">$34.99</span>
+                <button class="cart-button" onclick="addToCart('LED Desk Lamp')">
+                    Add to Cart
+                </button>
+            </div>
+
+
+            <div class="product-card">
+                <div class="product-image">🎧</div>
+                <h3>Headphone Stand</h3>
+                <p>Keep your headphones organized and protected.</p>
+                <span class="price">$24.99</span>
+                <button class="cart-button" onclick="addToCart('Headphone Stand')">
+                    Add to Cart
+                </button>
+            </div>
+
+
+            <div class="product-card">
+                <div class="product-image">🖥️</div>
+                <h3>Monitor Stand</h3>
+                <p>Improve your desk setup and viewing position.</p>
+                <span class="price">$39.99</span>
+                <button class="cart-button" onclick="addToCart('Monitor Stand')">
+                    Add to Cart
+                </button>
+            </div>
+
+
+            <div class="product-card">
+                <div class="product-image">🌈</div>
+                <h3>RGB LED Strip</h3>
+                <p>Add colorful lighting to your desktop setup.</p>
+                <span class="price">$19.99</span>
+                <button class="cart-button" onclick="addToCart('RGB LED Strip')">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>© 2026 DeskVibe. All rights reserved.</p>
+        <p>Contact: hello@deskvibe.com</p>
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script>
+        function addToCart(productName) {
+            alert(productName + " has been added to your cart!");
+        }
+    </script>
+
+</body>
+</html>
+```
